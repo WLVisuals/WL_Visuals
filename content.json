@@ -1,0 +1,268 @@
+{
+  "profile": {
+    "name": "Wanrap Laloo",
+    "title": "Cinematic videographers | Editor | Photographer",
+    "location": "Shillong, Meghalaya, India",
+    "bio": "Vision and instinct. Exploring the unconventional through high-end commercial work and cinematic storytelling.",
+    "profileImage": "/images/profile.jpg.jpg"
+  },
+  "contact": {
+    "email": "Wanraplaloo70@gmail.com",
+    "instagram": "https://www.instagram.com/wanrap_laloo",
+    "phone": "+91 9366608472"
+  },
+  "portfolio": [
+    {
+      "id": "1",
+      "title": "Gucci Non-commercial shoot",
+      "category": "Commercial",
+      "mediaUrl": "/images/Gucci Non-commercial shoot.mp4",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "2",
+      "title": "Hyundai Verna Non-commercial",
+      "category": "Automotive",
+      "mediaUrl": "/images/Hyundai Verna Non-commercial.mov",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "3",
+      "title": "JI Interiors Final",
+      "category": "Commercial",
+      "mediaUrl": "/images/JI Interiors Final.mp4",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "4",
+      "title": "Serenitas montage video",
+      "category": "Direction",
+      "mediaUrl": "/images/Serenitas montage video.mov",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "5",
+      "title": "Langkawet Ad",
+      "category": "Commercial",
+      "mediaUrl": "/images/Langkawet Ad.mov",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "6",
+      "title": "SIS campaign video",
+      "category": "Commercial",
+      "mediaUrl": "/images/SIS campaign video.mp4",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "7",
+      "title": "Earmacs Tourism",
+      "category": "Commercial",
+      "mediaUrl": "/images/Earmacs Tourism.mp4",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "8",
+      "title": "EARMACS Piggery Ad",
+      "category": "Commercial",
+      "mediaUrl": "/images/EARMACS Piggery Ad.mov",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "9",
+      "title": "E-cycle Video for NEHU",
+      "category": "Commercial",
+      "mediaUrl": "/images/E-cycle Video for NEHU.mp4",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "10",
+      "title": "B.K. After party",
+      "category": "Event",
+      "mediaUrl": "/images/B.K. After party.mov",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "11",
+      "title": "Super Stock",
+      "category": "Automotive",
+      "mediaUrl": "/images/SUPER STOCK.mp4",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "12",
+      "title": "NFS MW Edit",
+      "category": "Editing",
+      "mediaUrl": "/images/NFS_MW EDIT.mp4",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "13",
+      "title": "Crystal Garage Car Meet",
+      "category": "Automotive",
+      "mediaUrl": "/images/Crystal garage Car meet.mp4",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "14",
+      "title": "Er_Mai Cine Intro",
+      "category": "Direction",
+      "mediaUrl": "/images/Er_Mai Cine Intro.mov",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "15",
+      "title": "Stilletto",
+      "category": "Direction",
+      "mediaUrl": "/images/Stilletto.mov",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "16",
+      "title": "Yoompa",
+      "category": "Direction",
+      "mediaUrl": "/images/Yoompa.mp4",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "17",
+      "title": "Montage 1",
+      "category": "Direction",
+      "mediaUrl": "/images/0145edae-f8ec-4a15-b9b7-010dbe2686d4.mp4",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "18",
+      "title": "Montage 2",
+      "category": "Editing",
+      "mediaUrl": "/images/lv_0_20230902145122.mp4",
+      "description": "",
+      "rotation": -90
+    },
+    {
+      "id": "19",
+      "title": "Sunset Car Meet",
+      "category": "Photography",
+      "mediaUrl": "/images/Sunset_Car_Meet.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "20",
+      "title": "Playful Wedding Collage",
+      "category": "Photography",
+      "mediaUrl": "/images/Playful_Wedding_Collage.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "21",
+      "title": "Wedding Reception Details",
+      "category": "Photography",
+      "mediaUrl": "/images/Wedding_Reception_Details.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "22",
+      "title": "Wedding Car Decoration",
+      "category": "Photography",
+      "mediaUrl": "/images/Wedding_Car_Decoration.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "23",
+      "title": "Bridal Accessories",
+      "category": "Photography",
+      "mediaUrl": "/images/Bridal_Accessories.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "24",
+      "title": "Wedding Rings Detail",
+      "category": "Photography",
+      "mediaUrl": "/images/Wedding_Rings_Detail.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "25",
+      "title": "Classic Wedding Portraits",
+      "category": "Photography",
+      "mediaUrl": "/images/Classic_Wedding_Portraits.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "26",
+      "title": "Intimate Bridal Portrait",
+      "category": "Photography",
+      "mediaUrl": "/images/Intimate_Bridal_Portrait.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "27",
+      "title": "Moody Vintage Portrait",
+      "category": "Photography",
+      "mediaUrl": "/images/Moody_Vintage_Portrait.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "28",
+      "title": "Editorial Bridal Concept",
+      "category": "Photography",
+      "mediaUrl": "/images/Editorial_Bridal_Concept.jpg",
+      "description": "",
+      "rotation": 0
+    },
+    {
+      "id": "new_1782303231342_0",
+      "title": "MHSSP Yr 2 Documentation",
+      "category": "Video",
+      "mediaUrl": "/images/MHSSP Yr 2 Documentation.mp4",
+      "rotation": 0
+    },
+    {
+      "id": "new_1782303231342_1",
+      "title": "Miss Chase Black Jumpsuit",
+      "category": "Video",
+      "mediaUrl": "/images/Miss Chase Black Jumpsuit .mp4",
+      "rotation": 0
+    },
+    {
+      "id": "new_1782303231342_2",
+      "title": "SuzukiSwift",
+      "category": "Video",
+      "mediaUrl": "/images/SuzukiSwift.mp4",
+      "rotation": -90
+    },
+    {
+      "id": "new_1782303231342_3",
+      "title": "Ugroww Ad",
+      "category": "Video",
+      "mediaUrl": "/images/Ugroww Ad.mov",
+      "rotation": 0
+    }
+  ]
+}
